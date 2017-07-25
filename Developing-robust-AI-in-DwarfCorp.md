@@ -1,4 +1,5 @@
 
+* This is currently being written ... may not make sense right now...*
 # Developing Robust AI in *DwarfCorp*
 
 [DwarfCorp](www.dwarfcorp.com) is an [open-source (MIT licensed)](https://github.com/CompletelyFairGames/dwarfcorp) base building strategy game from Completely Fair Games, slated for release in September 2017. While the game is in development, we provide [free builds on our website](www.dwarfcorp.com/site/download). The game is inspired by [Dwarf Fortress](http://www.bay12games.com/dwarves/) by Bay 12 Games, and of course [Minecraft](http://minecraft.net), among other similar games in the same genre.
