@@ -116,9 +116,11 @@ Always give your new entities a default constructor or you won't be able to load
         {
 
         }
-```cs
+```
+
 'CreateCosmeticChildren' is called when an object is loaded as part of a save game. This is a good pattern to follow and is how most items in the game are implemented.
 
+```cs
         public ManaLamp(ComponentManager Manager, Vector3 position, List<ResourceAmount> Resources) :
             base(Manager, "Lamp", Matrix.CreateTranslation(position), new Vector3(1.0f, 1.0f, 1.0f), Vector3.Zero, new CraftDetails(Manager, "Mana Lamp", Resources))
         {
