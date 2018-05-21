@@ -20,7 +20,7 @@ This guide will provide you with a workaround for using XNA in Visual Studio 201
 
  4. Open the ReadMe in the zip file and follow instructions by installing the programs in their numbered order. (The vsix file should give a warning message but other than that install for VS2017 without problems.)
   
- 4. Copy everything from `C:\Program Files (x86)\MSBuild\Microsoft\XNA Game Studio` to `C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\MSBuild\Microsoft\XNA Game Studio`
+ 4. Copy everything from `C:\Program Files (x86)\MSBuild\Microsoft\XNA Game Studio` to `C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\MSBuild\Microsoft\XNA Game Studio` (You'll have to make a new folder called XNA Game Studio)
  
  5. Open the Visual Studio 2017 developer command prompt by searching for `Developer command prompt for VS 2017` as administrator and execute
  the following code: (this will add the new version of Microsoft.Build.Framework to the Global Assembly Cache).
