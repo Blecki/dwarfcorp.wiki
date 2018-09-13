@@ -126,8 +126,11 @@ This one is pretty simple. Remember that these json files need to be at exactly 
 The last piece of our mana lamp is the code that backs it up. When mods are loaded, the game will find any .cs files in the mod's root directory and compile them into an assembly. We decided to go with this method because it brings us a number of features that are important to us.
 	
 A. You don't need to be able to build the source of the game to create a mod. Setting up the build environment for DwarfCorp can be challenging, so we didn't want to make it a requirement.
+
 B. We can see the source code for the mod. We experimented with app domains and other methods of making mods secure, but reached a point where mods were either going to be 'dangerous' or just weren't going to happen. This method, at least, allows mods to be vetted.
+
 C. It forces mods to be open source. Besides the aformentioned ability to see what a mod is actually doing, we felt that this would encourage modders to build upon each other in interesting ways.
+
 D. Mods aren't tied to a specific version of the game. Yes, updates to the core game can and will break them, but if we required modders to compile themselves, every new version would definitely break every mod. This way - it might break, but most of the time, it won't.
 
 On to the code. The mana lamp source file looks like any other C# file -
